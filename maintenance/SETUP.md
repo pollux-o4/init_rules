@@ -4,7 +4,7 @@
 
 ## 1. 저장소 준비
 
-- 원본 하나만 클론해 두고 `git pull`로 갱신한다. 예: `~/.codex/init-rules` · 사용자는 `main`, 유지보수는 `dev`
+- 위치: `~/.codex/init-rules` · 사용자는 `main`, 유지보수는 `dev`
 - 훅 연결: `git config core.hooksPath .githooks` (커밋 형식·비밀값 검사)
 - 원격 저장소는 공개 상태이므로 개인 경로·비밀값·개인 데이터를 넣지 않는다.
 
