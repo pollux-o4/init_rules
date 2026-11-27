@@ -20,8 +20,11 @@
 
 ## 프로젝트 적용
 
-1. 프로젝트 루트에 `.init_rules/`로 `RULE-*.md`를 복사한다.
-2. `templates/AGENTS.project.md`로 프로젝트 `AGENTS.md`를 작성한다.
+1. 프로젝트 루트에 submodule로 연결하고 출시 태그에 고정한다.
+   - `git submodule add https://github.com/pollux-o4/init_rules .init_rules`
+   - `git -C .init_rules checkout v<버전>` 후 `.init_rules`를 커밋한다.
+   - 갱신: `git submodule update --remote .init_rules` 후 변경 내용을 확인하고 커밋한다.
+2. `templates/AGENTS.project.md`로 프로젝트 `AGENTS.md`를 작성한다. 프로젝트 고유 규칙은 `.init_rules/`가 아닌 `AGENTS.md`에 둔다.
 3. 필요한 문서 템플릿만 `docs/` 아래에 복사한다.
 4. 확인: `rg -n '\{\{' AGENTS.md` 결과 없음 · `rg --files .init_rules | rg RULE-CORE`로 ID 탐색 가능
 
