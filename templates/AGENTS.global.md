@@ -45,4 +45,4 @@
 ## 진입점
 
 - 규칙과 템플릿은 `{{init-rules 경로}}/rules/README.md`에서 시작한다.
-- 프로젝트에 `.init_rules/`가 없거나 비어 있으면 `rules/README.md`의 '프로젝트 적용'을 따른다.
+- 프로젝트에 `.init_rules/`가 없거나 비어 있으면 `RULE-INIT`을 따른다.
