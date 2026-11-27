@@ -44,5 +44,5 @@
 
 ## 진입점
 
-- 규칙과 템플릿은 `{{init-rules 경로}}/README.md`에서 시작한다.
-- 프로젝트에 `.init_rules/`가 없거나 비어 있으면 README의 '프로젝트 적용'을 따른다.
+- 공통 규칙은 `{{init-rules 경로}}/rules/`에서 RULE ID로 찾는다.
+- 프로젝트에 `.init_rules`가 없거나 연결이 끊겨 있으면 `{{init-rules 경로}}/setup/`의 프로젝트 적용을 사용자에게 제안한다.
