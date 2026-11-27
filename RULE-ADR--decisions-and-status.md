@@ -7,7 +7,7 @@
   - current: 현재 적용. 같은 관심사에 여러 current가 공존할 수 있다.
   - stale: 적용 종료. review: 유효성 재검토.
   - proposed: 제안. rejected: 기각.
-- 대체
+- 대체: 불변 ADR(Nygard)
   - 의미 변경은 새 ID로 기록하고 새 ADR에 `대체: 이전 ID`를 남긴다.
   - 새 ADR 작성과 이전 파일의 stale 변경을 같은 변경 단위로 처리한다.
   - 이력은 기존 관심사 폴더에 보존한다.
