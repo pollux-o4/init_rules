@@ -8,5 +8,4 @@
 - RULE-TEST: 명세 ID와 테스트 대응
 - RULE-OPS: 운영 안내·진입점·C4
 - RULE-TRB: 트러블슈팅 제안 조건·승인·배치
-- RULE-INIT: 프로젝트 적용 절차
 - 양식: 저장소 루트 `templates/` · `{{...}}`는 적용 시 채울 자리
