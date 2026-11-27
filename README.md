@@ -20,6 +20,11 @@
 
 ## 프로젝트 적용
 
+사용자에게 먼저 제안하고 승인 후 진행한다.
+
+- 이미 연결된 프로젝트에서 `.init_rules/`가 비어 있으면: 프로젝트의 1회 세팅 명령을 제안한다. 없으면 기존 실행기로 묶어 만들 것을 제안한다.
+- 연결되지 않은 프로젝트:
+
 1. 프로젝트 루트에 submodule로 연결하고 출시 태그에 고정한다.
    - `git submodule add https://github.com/pollux-o4/init_rules .init_rules`
    - `git -C .init_rules checkout v<버전>` 후 `.init_rules`를 커밋한다.
