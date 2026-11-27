@@ -4,7 +4,7 @@ set -euo pipefail
 subject=$(head -n1 "$1")
 case "$subject" in Merge*|Revert*|fixup!*|squash!*) exit 0 ;; esac
 if ! grep -qP '^(feat|fix|docs|refactor|test|chore|ci|perf|release)(\([a-z0-9-]+\))?: .*\p{Hangul}' <<<"$subject"; then
-  echo "커밋 제목 형식: type(scope): 한국어 설명 · 예: docs(rules): 승인 조건을 명시한다" >&2
+  echo "커밋 제목 형식: type(scope): 한국어 설명 · 예: docs(rules): 승인 조건 명시" >&2
   echo "현재 제목: $subject" >&2
   exit 1
 fi

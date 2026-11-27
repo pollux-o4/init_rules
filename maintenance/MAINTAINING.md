@@ -35,8 +35,8 @@
 
 ## 커밋 메시지
 
-- 형식: `type(scope): 한국어 설명` · 설명은 자연스러운 공문서체의 `~한다`로 끝낸다.
-  - 예: `docs(rules): 승인 조건을 명시한다`
+- 형식: `type(scope): 한국어 설명` · 설명은 명사형으로 끝낸다(개조식).
+  - 예: `docs(rules): 승인 조건 명시`
 - type: feat · fix · docs · refactor · test · chore · ci · perf · release
 - 강제: `.githooks/commit-msg`(형식) · `.githooks/pre-commit`(gitleaks 비밀값 검사)
 
