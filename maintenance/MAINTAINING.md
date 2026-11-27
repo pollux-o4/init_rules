@@ -25,6 +25,21 @@
 2. 전역 지침에 해당하면 `~/.codex/AGENTS.md`에도 반영한다.
 3. 각 프로젝트의 `.init_rules/`는 필요할 때 다시 복사한다. 프로젝트별로 고친 내용이 있으면 먼저 비교한다.
 
+## 브랜치·출시
+
+- `dev`: 작업 이력 · `main`: 출시 이력·기본 브랜치. 두 브랜치만 상시 유지한다.
+- 출시: `dev→main` squash 병합 하나가 곧 출시이며, 병합 후 `v<버전>` 태그를 단다.
+  - 제목: `release: init-rules <버전>` · 본문: 사용자가 체감하는 변경을 명사형 종결로 한 줄씩 적는다.
+- 동기화: 출시 뒤 `main`을 `dev`에 병합한다.
+- 기능·실험은 단기 브랜치에서 작업해 `dev`에 병합하고, 병합 후 브랜치를 지운다. 체크포인트는 태그로 남긴다.
+
+## 커밋 메시지
+
+- 형식: `type(scope): 한국어 설명` · 설명은 자연스러운 공문서체의 `~한다`로 끝낸다.
+  - 예: `docs(rules): 승인 조건을 명시한다`
+- type: feat · fix · docs · refactor · test · chore · ci · perf · release
+- 강제: `.githooks/commit-msg`(형식) · `.githooks/pre-commit`(gitleaks 비밀값 검사)
+
 ## 공개 전 점검
 
 - `rg -n '/home/|@gmail|token|secret' .` 결과 없음

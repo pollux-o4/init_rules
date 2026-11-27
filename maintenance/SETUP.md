@@ -5,6 +5,7 @@
 ## 1. 저장소 준비
 
 - 위치: `~/.codex/init-rules` · 작업 브랜치: `dev` · `main`은 `origin/main`을 추적
+- 훅 연결: `git config core.hooksPath .githooks` (커밋 형식·비밀값 검사)
 - 원격 저장소는 공개 상태이므로 개인 경로·비밀값·개인 데이터를 넣지 않는다.
 
 ## 2. 사용 방법
