@@ -44,4 +44,4 @@
 ## 진입점
 
 - 규칙과 템플릿은 `{{init-rules 경로}}/README.md`에서 시작한다.
-- 프로젝트에 적용할 때는 별도 요청을 받은 후 `templates/AGENTS.project.md`를 기준으로 작성한다.
+- 프로젝트에 `.init_rules/`가 없으면 README의 '프로젝트 적용'을 따른다.

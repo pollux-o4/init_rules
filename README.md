@@ -1,4 +1,4 @@
-# 전역 프로젝트 규칙 (시범안)
+# 전역 프로젝트 규칙
 
 같은 폴더에서 RULE ID로 담당 파일을 찾는다.
 
@@ -18,6 +18,13 @@
 - 관심사별 문서: `decisions/` · `specs/` · `troubleshooting/`
 - `{{...}}`: 프로젝트 적용 시 채울 자리
 
+## 프로젝트 적용
+
+1. 프로젝트 루트에 `.init_rules/`로 `RULE-*.md`를 복사한다.
+2. `templates/AGENTS.project.md`로 프로젝트 `AGENTS.md`를 작성한다.
+3. 필요한 문서 템플릿만 `docs/` 아래에 복사한다.
+4. 확인: `rg -n '\{\{' AGENTS.md` 결과 없음 · `rg --files .init_rules | rg RULE-CORE`로 ID 탐색 가능
+
 ## 저장소 관리 · `maintenance/`
 
-- 사람용 설정·유지보수 안내 · 규칙 적용 작업에서는 읽지 않음
+- github init 설정 · repo 유지보수 안내 · 규칙 적용 작업에서는 읽지 않음
