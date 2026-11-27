@@ -11,4 +11,4 @@
   - 의미 변경은 새 ID로 기록하고 새 ADR에 `대체: 이전 ID`를 남긴다.
   - 새 ADR 작성과 이전 파일의 stale 변경을 같은 변경 단위로 처리한다.
   - 이력은 기존 관심사 폴더에 보존한다.
-- 검색 예: `rg --files decisions | rg '/gtk/.*--current\.md$'`
+- 검색 예: `rg --files decisions | rg '/<관심사>/.*--current\.md$'`

@@ -4,7 +4,7 @@
   - 동작: `specs/behavior/SAVE-001--close-flush.md`
   - 데이터: `specs/data/DATA-001--notes-format.md`
   - 품질: `specs/quality/PERF-001--input-responsiveness.md`
-- 계약 하나당 ID 하나, 관련 성공·실패 사례를 묶는다.
+- 계약 하나에 ID 하나를 부여하고, 관련 성공·실패 사례를 함께 묶는다.
 - 필수 항목
   - 공통: Design by Contract(사전·사후 조건) · 범위 · 실패 복구 · 관찰 가능한 완료 기준.
   - 데이터: 의미·검증·호환성.
