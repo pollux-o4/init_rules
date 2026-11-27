@@ -17,3 +17,7 @@
 - `AGENTS.project.md`: 프로젝트 지침 · 진입점과 프로젝트 값
 - 관심사별 문서: `decisions/` · `specs/` · `troubleshooting/`
 - `{{...}}`: 프로젝트 적용 시 채울 자리
+
+## 저장소 관리 · `maintenance/`
+
+- 사람용 설정·유지보수 안내 · 규칙 적용 작업에서는 읽지 않음
